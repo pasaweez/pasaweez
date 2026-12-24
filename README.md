@@ -22,11 +22,6 @@ Software engineer. I like art, philosophy, and the way one small drop moves the 
 - [pukpui](https://github.com/pasaweez/pukpui): a LINE bot that reads food labels and reminds you before food expires.
 - [react-nestjs-boilerplate](https://github.com/pasaweez/react-nestjs-boilerplate): a NestJS and React starter with auth, queues and an MCP server.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pasaweez/pasaweez/stats/dark.svg">
-  <img alt="Contributions and pull requests in the last year, public repos, and a calendar of the last 14 weeks." src="https://raw.githubusercontent.com/pasaweez/pasaweez/stats/light.svg">
-</picture>
-
 *We shape clay into a pot, but the empty space inside is what makes it useful.* Lao Tzu
 
 [Portfolio](https://pasaweez.helix-code-labs.com) · [LinkedIn](https://www.linkedin.com/in/pasaweez/) · [X](https://x.com/pasaweez)

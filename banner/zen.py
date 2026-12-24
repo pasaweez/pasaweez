@@ -16,9 +16,9 @@ from pathlib import Path
 W, H, S = 840, 324, 3          # canvas and pixel size
 GAP, RINGS = 12, 7             # groove spacing and grooves per planet
 FRAMES, DAY = 32, 24           # light steps and seconds for one turn
-# background, groove, night side, day side, ripple
-THEMES = {"dark": ("#0d1117", "#2b3645", "#1d2530", "#f2ead8", "#f2ead8"),
-          "light": ("#f1eadc", "#d8cdb8", "#333d4a", "#a9b1b1", "#333d4a")}
+# groove, night side, day side, ripple. No background, so the page colour shows through.
+THEMES = {"dark": ("#2b3645", "#1d2530", "#f2ead8", "#f2ead8"),
+          "light": ("#dde1e6", "#333d4a", "#a9b1b1", "#333d4a")}
 CRESTS = [(0, 0), (.22, .95), (.6, .1), (.95, .5), (1.35, .05), (1.75, .24), (2.3, 0)]  # seconds, brightness: one hit, then weaker waves
 GROUPS = [  # seconds between drops, then x, y, radius of each stone
     (12, [(95, 157, 24), (62, 155, 8), (127, 147, 8), (48, 193, 10), (165, 164, 8)]),
@@ -87,10 +87,10 @@ def disc(r):
 
 
 def banner(theme, moving=True):
-    bg, groove, night, day, ripple = THEMES[theme]
+    groove, night, day, ripple = THEMES[theme]
     base, rings = sand()
     everything = base + [c for cells in rings.values() for c in cells]
-    out = f'<rect width="{W}" height="{H}" fill="{bg}"/><path fill="{groove}" d="{runs(everything)}"/>'
+    out = f'<path fill="{groove}" d="{runs(everything)}"/>'
     css = ""
     if moving:
         for (owner, k), cells in sorted(rings.items()):

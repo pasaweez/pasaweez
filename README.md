@@ -13,7 +13,7 @@ Software engineer. I like art, philosophy, and the way one small drop moves the 
 
 [**Inlay**](https://inlay.helix-code-labs.com), a photo collage app · [code](https://github.com/pasaweez/inlay)<br>
 [**Portfolio**](https://pasaweez.helix-code-labs.com), my projects as a small city · [code](https://github.com/pasaweez/portfolio)<br>
-[**loam**](https://github.com/pasaweez/loam), turns Claude Code sessions into a linked markdown wiki<br>
+[**loam**](https://github.com/pasaweez/loam), a Claude Code plugin that turns your sessions into a linked markdown wiki<br>
 [**pukpui**](https://github.com/pasaweez/pukpui), a LINE bot that reminds you before food expires<br>
 [**react-nestjs-boilerplate**](https://github.com/pasaweez/react-nestjs-boilerplate), a starter with auth, queues and an MCP server
 

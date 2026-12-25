@@ -1,6 +1,6 @@
 # The gardener
 
-My profile picture. He keeps a zen garden, and he wears glasses like me.
+My profile picture. He looks after a zen garden, like the one on [my profile](https://github.com/pasaweez).
 
 <img src="sand-rake.gif" width="260" alt="Pixel art of a gardener in a straw hat and round glasses. He rakes lines in the sand while a leaf falls.">
 

@@ -1,0 +1,14 @@
+name: Zen garden
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: pasaweez/zen-garden-banner@v1
+        with:
+          options: bg=github

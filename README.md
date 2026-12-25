@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="banner/zen-dark-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="banner/zen-light-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="banner/zen-dark.svg">
-  <img alt="Pixel art of a raked zen garden where the stones are planets. Ripples spread from each group like drops on water." src="banner/zen-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pasaweez/pasaweez/zen-garden/dark-still.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/pasaweez/pasaweez/zen-garden/light-still.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pasaweez/pasaweez/zen-garden/dark.gif">
+  <img alt="Pixel art of a raked zen garden. Each stone is one of my repositories, and leaves fall when I push." src="https://raw.githubusercontent.com/pasaweez/pasaweez/zen-garden/light.gif">
 </picture>
 
 Software engineer. I like art, philosophy, and the way one small drop moves the whole pond.

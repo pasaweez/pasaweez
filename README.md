@@ -7,7 +7,7 @@
   <img alt="Pixel art of a raked zen garden. Each stone is one of my repositories, and leaves fall when I push." src="https://raw.githubusercontent.com/pasaweez/pasaweez/zen-garden/light.gif">
 </picture>
 
-## I turn business needs into working software.
+## I find out what won't work, then build what will.
 
 Software engineer. I like art, philosophy, and the way one small drop moves the whole pond.
 
